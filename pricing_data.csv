@@ -1,101 +1,151 @@
 id,name,category,description,market_price,rental_price
-uuid-1,Sony Alpha a7 III,Cameras,"Mirrorless Digital Camera with 28-70mm Lens. Great for 4K video.",1999.99,75.00
-uuid-2,Canon EOS R6,Cameras,"Professional mirrorless camera with high speed autofocus and 4K recording.",2499.00,95.00
-uuid-3,DJI Mavic Air 2,Drones,"Drone Quadcopter with 4K Camera 48MP Video 10km Video Transmission.",799.00,45.00
-uuid-4,Manfrotto Tripod,Accessories,"Professional aluminum tripod with fluid head for cameras and binoculars.",249.50,15.00
-uuid-5,SanDisk 128GB SD Card,Storage,"High speed memory card for 4K video recording in cameras.",35.99,5.00
-uuid-6,Apple MacBook Pro 14,Computing,"M3 Chip laptop, 16GB RAM, 512GB SSD. Perfect for video editing.",1599.00,120.00
-uuid-7,Logitech MX Master 3,Computing,"Advanced wireless mouse for productivity and editing.",99.00,10.00
-uuid-8,Sony FE 50mm f/1.8 Lens,Lenses,"Standard prime lens for Sony E-mount mirrorless cameras.",248.00,20.00
-uuid-9,Bose QuietComfort 45,Audio,"Wireless noise-canceling headphones for focused creative work.",329.00,25.00
-uuid-10,Elgato Stream Deck,Accessories,"Customizable LCD keys for controlling apps and tools.",149.99,15.00
-uuid-11,Rode VideoMic Pro+,Audio,"On-camera shotgun microphone for high-quality audio recording.",299.00,20.00
-uuid-12,Samsung T7 Shield 2TB,Storage,"Rugged portable SSD with high transfer speeds for large video files.",179.99,15.00
-uuid-13,GoPro HERO12 Black,Cameras,"Waterproof action camera with HDR video and HyperSmooth stabilization.",399.00,35.00
-uuid-14,Fujifilm X-T4,Cameras,"Versatile mirrorless camera with excellent film simulations.",1699.00,70.00
-uuid-15,Nikon Z6 II,Cameras,"Full-frame mirrorless camera optimized for photography and video.",1996.95,80.00
-uuid-16,Sigma 24-70mm f/2.8,Lenses,"Art series zoom lens for sharp professional photography.",1099.00,50.00
-uuid-17,DJI RS 3 Pro Gimbal,Accessories,"Advanced 3-axis stabilizer for professional cinema cameras.",869.00,60.00
-uuid-18,Sennheiser HD 660S,Audio,"Open-back studio headphones for precise audio monitoring.",499.00,30.00
-uuid-19,BenQ SW271C Monitor,Computing,"27-inch 4K photo editing monitor with hardware calibration.",1599.00,100.00
-uuid-20,Wacom Intuos Pro,Computing,"Professional graphics tablet for digital illustration and retouching.",379.00,35.00
-uuid-21,Focusrite Scarlett 2i2,Audio,"USB audio interface for high-fidelity recording in home studios.",179.99,15.00
-uuid-22,Shure SM7B,Audio,"Dynamic vocal microphone popular for broadcasting and podcasting.",399.00,30.00
-uuid-23,Blue Yeti USB Microphone,Audio,"Multi-pattern USB mic for easy high-quality voice recording.",129.00,15.00
-uuid-24,Keychron K2 Keyboard,Computing,"Mechanical keyboard with RGB backlight and wireless connectivity.",89.00,10.00
-uuid-25,Peak Design Backpack,Accessories,"Ergonomic 20L everyday backpack designed for gear protection.",279.95,15.00
-uuid-26,Zhiyun Crane Plus,Accessories,"Handheld stabilizer for DSLRs and mirrorless systems.",369.00,30.00
-uuid-27,Atomos Ninja V,Accessories,"5-inch 4K HDMI recording monitor for external camera recording.",499.00,45.00
-uuid-28,Blackmagic Pocket 6K,Cameras,"Cinema camera with Super 35 sensor and EF lens mount.",1995.00,150.00
-uuid-29,Nanlite Pavotube II,Lighting,"RGBWW LED pixel tube for creative studio lighting setups.",399.00,35.00
-uuid-30,Aputure LS C300d II,Lighting,"Powerful COB LED light for professional film production.",949.00,85.00
-uuid-31,WD 10TB Elements,Storage,"High-capacity external hard drive for long-term project archiving.",199.99,15.00
-uuid-32,Razer Blade 15,Computing,"High-performance laptop for gaming and intensive video rendering.",2499.99,180.00
-uuid-33,ASUS ProArt Display,Computing,"Calibrated professional monitor for color-accurate design work.",699.00,55.00
-uuid-34,Zoom H6 Recorder,Audio,"Portable handy recorder with interchangeable capsule system.",329.99,30.00
-uuid-35,Tascam DR-40X,Audio,"Four-track digital audio recorder and USB audio interface.",199.00,20.00
-uuid-36,Lexar CFexpress 128GB,Storage,"Type B memory card for high-resolution cinema cameras.",149.00,15.00
-uuid-37,Godox SL-60W,Lighting,"Budget-friendly daylight-balanced LED video light for creators.",139.00,15.00
-uuid-38,SmallRig Camera Cage,Accessories,"Aluminum alloy protective frame for rigging camera accessories.",89.00,10.00
-uuid-39,Joby GorillaPod 5K,Accessories,"Flexible tripod for mounting cameras on various surfaces.",119.00,10.00
-uuid-40,Lowepro ProTactic 450,Accessories,"Heavy-duty tactical camera backpack with modular attachments.",249.00,15.00
-uuid-41,Anker PowerCore 26800,Accessories,"High-capacity portable charger for mobile devices and cameras.",65.99,8.00
-uuid-42,Kingston FURY 64GB RAM,Computing,"High-speed DDR5 memory kit for desktop workstation upgrades.",210.00,15.00
-uuid-43,Elgato Key Light,Lighting,"Desk-mounted LED panel for professional stream lighting.",199.99,20.00
-uuid-44,Philips Hue Play Bar,Lighting,"Smart ambient lighting for workspace and studio background.",159.99,15.00
-uuid-45,Dell UltraSharp U2723QE,Computing,"4K USB-C hub monitor with IPS Black technology.",579.00,45.00
-uuid-46,SteelSeries Arctis Nova,Audio,"Premium wireless headset with spatial audio for gaming.",349.00,25.00
-uuid-47,Corsair K95 Platinum,Computing,"Mechanical gaming keyboard with dedicated macro keys.",199.00,15.00
-uuid-48,LaCie Rugged SSD,Storage,"Drop-resistant external drive with USB-C connectivity.",229.00,20.00
-uuid-49,Pelican 1510 Case,Accessories,"Watertight hardshell travel case for sensitive equipment.",219.00,20.00
-uuid-50,Rodecaster Pro II,Audio,"Integrated audio production studio for podcasters and streamers.",699.00,60.00
-uuid-51,GoPro Suction Cup Mount,Accessories,"Industrial strength suction cup for action cameras.",39.99,5.00
-uuid-52,Canon RF 85mm f/1.2L,Lenses,"Ultra-fast portrait lens for Canon mirrorless systems.",2799.00,120.00
-uuid-53,LG UltraFine 5K Display,Computing,"High-resolution monitor optimized for macOS workflows.",1299.00,90.00
-uuid-54,Samsung 990 Pro 2TB,Storage,"Internal NVMe SSD with extreme read/write speeds.",169.99,10.00
-uuid-55,Beyerdynamic DT 990 Pro,Audio,"Open-back studio headphones for professional mixing.",159.00,15.00
-uuid-56,Godox VL150 LED Light,Lighting,"Silent and powerful light source for video production.",399.00,35.00
-uuid-57,Panasonic Lumix GH6,Cameras,"Micro Four Thirds camera focused on high-end video features.",1699.00,85.00
-uuid-58,Apple iPad Pro 12.9,Computing,"M2 chip tablet with Liquid Retina XDR display for artists.",1099.00,80.00
-uuid-59,Razer DeathAdder V3 Pro,Computing,"Ultra-lightweight wireless gaming mouse.",149.99,10.00
-uuid-60,Logitech G915 TKL,Computing,"Low-profile wireless mechanical gaming keyboard.",229.00,15.00
-uuid-61,Nikon Z 24-70mm f/2.8 S,Lenses,"Professional-grade zoom lens for Nikon Z-series cameras.",2296.00,95.00
-uuid-62,Peak Design Travel Tripod,Accessories,"Carbon fiber tripod that folds down extremely small.",599.00,35.00
-uuid-63,Goal Zero Yeti 500X,Accessories,"Portable power station for charging gear on remote shoots.",549.00,50.00
-uuid-64,PreSonus Eris E5,Audio,"Active studio monitors for accurate audio playback.",249.00,25.00
-uuid-65,Litra Torch 2.0,Lighting,"Compact, waterproof LED light for action photography.",89.00,10.00
-uuid-66,Insta360 X3,Cameras,"360-degree action camera with 5.7K video and AI editing.",449.00,40.00
-uuid-67,Blue Compass Boom Arm,Audio,"Premium broadcast boom arm with internal springs.",99.00,10.00
-uuid-68,Synology DS923+,Storage,"4-bay NAS for centralized file storage and backup.",599.00,45.00
-uuid-69,Huion Kamvas Pro 16,Computing,"2.5K pen display for professional digital drawing.",599.00,45.00
-uuid-70,PolarPro VND Filter,Accessories,"Variable neutral density filter for cinematic motion blur.",249.00,15.00
-uuid-71,Shimoda Explore V2 35,Accessories,"Adventure camera backpack for outdoor shooters.",399.00,25.00
-uuid-72,Intel Core i9-14900K,Computing,"Desktop processor with 24 cores for extreme multitasking.",589.00,40.00
-uuid-73,Nvidia RTX 4090,Computing,"Flagship graphics card for 4K gaming and 3D rendering.",1599.00,150.00
-uuid-74,NZXT H7 Flow Case,Computing,"Mid-tower PC case with high airflow.",129.00,15.00
-uuid-75,Noctua NH-D15,Computing,"Premium dual-tower CPU cooler for silent performance.",109.00,10.00
-uuid-76,EVGA SuperNova 850 G6,Computing,"850W 80 Plus Gold modular power supply.",149.00,15.00
-uuid-77,Microsoft Surface Laptop 5,Computing,"Elegant touchscreen laptop for business use.",999.00,75.00
-uuid-78,Universal Audio Apollo Solo,Audio,"Thunderbolt 3 audio interface with real-time processing.",499.00,45.00
-uuid-79,Sigma 16mm f/1.4 DC DN,Lenses,"Wide-angle prime lens for APS-C mirrorless cameras.",399.00,25.00
-uuid-80,Tiffen Black Pro-Mist 1/4,Accessories,"Diffusion filter for creating a cinematic soft glow.",95.00,10.00
-uuid-81,Sony NP-FZ100 Battery,Accessories,"Rechargeable lithium-ion battery for Sony cameras.",78.00,5.00
-uuid-82,ISDT LP2 Air Charger,Accessories,"Dual channel smart charger for camera batteries.",55.00,5.00
-uuid-83,Tether Tools USB-C Cable,Accessories,"High-speed cable for tethered shooting.",52.00,5.00
-uuid-84,GVM RGB LED Panel,Lighting,"Bi-color and RGB video light with app control.",129.00,15.00
-uuid-85,Savage Seamless Paper,Accessories,"Professional backdrop for studio portrait photography.",65.00,10.00
-uuid-86,Neewer C-Stand,Lighting,"Heavy-duty light stand with grip arm.",159.00,20.00
-uuid-87,Comica BoomX-D D2,Audio,"Wireless lapel microphone system for dual interviews.",189.00,20.00
-uuid-88,ViewSonic ColorPro 27,Computing,"Factory-calibrated monitor for photographers.",499.00,40.00
-uuid-89,Crucial X8 2TB SSD,Storage,"Portable SSD with rugged design and USB 3.2 speed.",139.00,10.00
-uuid-90,G.Skill Trident Z5 RGB,Computing,"32GB DDR5 RAM kit with high frequency.",125.00,10.00
-uuid-91,ASUS ROG Strix Z790-E,Computing,"High-end motherboard with Wi-Fi 6E.",499.00,35.00
-uuid-92,Audioengine A2+ Wireless,Audio,"Desktop speakers with built-in DAC and Bluetooth.",269.00,20.00
-uuid-93,Logitech Brio 4K Webcam,Computing,"Ultra HD webcam for streaming and conferencing.",199.00,15.00
-uuid-94,Xbox Wireless Controller,Computing,"Ergonomic controller for PC and console gaming.",59.00,5.00
-uuid-95,DJI Mini 3 Pro,Drones,"Sub-249g drone with 4K HDR video.",759.00,50.00
-uuid-96,DJI OM 6 Gimbal,Accessories,"Handheld stabilizer for smooth mobile video recording.",159.00,15.00
-uuid-97,Falcon Eyes RX-18TD,Lighting,"Flexible LED light mat for creative lighting.",450.00,40.00
-uuid-98,Eizo ColorEdge CG2700S,Computing,"Top-tier monitor with built-in calibration sensor.",2499.00,180.00
-uuid-99,Elgato 4K60 Pro MK.2,Computing,"Internal capture card for high-resolution recording.",249.00,25.00
-uuid-100,Loupedeck Live S,Accessories,"Custom console for streamers and content creators.",189.00,20.00
+uuid-1,Sony Alpha a7 III,Cameras,"Mirrorless Digital Camera with 28-70mm Lens. Great for 4K video.",319998.4,12000.0
+uuid-2,Canon EOS R6,Cameras,"Professional mirrorless camera with high speed autofocus and 4K recording.",399840.0,15200.0
+uuid-3,DJI Mavic Air 2,Drones,"Drone Quadcopter with 4K Camera 48MP Video 10km Video Transmission.",127840.0,7200.0
+uuid-4,Manfrotto Tripod,Accessories,"Professional aluminum tripod with fluid head for cameras and binoculars.",39920.0,2400.0
+uuid-5,SanDisk 128GB SD Card,Storage,"High speed memory card for 4K video recording in cameras.",5758.4,800.0
+uuid-6,Apple MacBook Pro 14,Computing,"M3 Chip laptop, 16GB RAM, 512GB SSD. Perfect for video editing.",255840.0,19200.0
+uuid-7,Logitech MX Master 3,Computing,"Advanced wireless mouse for productivity and editing.",15840.0,1600.0
+uuid-8,Sony FE 50mm f/1.8 Lens,Lenses,"Standard prime lens for Sony E-mount mirrorless cameras.",39680.0,3200.0
+uuid-9,Bose QuietComfort 45,Audio,"Wireless noise-canceling headphones for focused creative work.",52640.0,4000.0
+uuid-10,Elgato Stream Deck,Accessories,"Customizable LCD keys for controlling apps and tools.",23998.4,2400.0
+uuid-11,Rode VideoMic Pro+,Audio,"On-camera shotgun microphone for high-quality audio recording.",47840.0,3200.0
+uuid-12,Samsung T7 Shield 2TB,Storage,"Rugged portable SSD with high transfer speeds for large video files.",28798.4,2400.0
+uuid-13,GoPro HERO12 Black,Cameras,"Waterproof action camera with HDR video and HyperSmooth stabilization.",63840.0,5600.0
+uuid-14,Fujifilm X-T4,Cameras,"Versatile mirrorless camera with excellent film simulations.",271840.0,11200.0
+uuid-15,Nikon Z6 II,Cameras,"Full-frame mirrorless camera optimized for photography and video.",319512.0,12800.0
+uuid-16,Sigma 24-70mm f/2.8,Lenses,"Art series zoom lens for sharp professional photography.",175840.0,8000.0
+uuid-17,DJI RS 3 Pro Gimbal,Accessories,"Advanced 3-axis stabilizer for professional cinema cameras.",139040.0,9600.0
+uuid-18,Sennheiser HD 660S,Audio,"Open-back studio headphones for precise audio monitoring.",79840.0,4800.0
+uuid-19,BenQ SW271C Monitor,Computing,"27-inch 4K photo editing monitor with hardware calibration.",255840.0,16000.0
+uuid-20,Wacom Intuos Pro,Computing,"Professional graphics tablet for digital illustration and retouching.",60640.0,5600.0
+uuid-21,Focusrite Scarlett 2i2,Audio,"USB audio interface for high-fidelity recording in home studios.",28798.4,2400.0
+uuid-22,Shure SM7B,Audio,"Dynamic vocal microphone popular for broadcasting and podcasting.",63840.0,4800.0
+uuid-23,Blue Yeti USB Microphone,Audio,"Multi-pattern USB mic for easy high-quality voice recording.",20640.0,2400.0
+uuid-24,Keychron K2 Keyboard,Computing,"Mechanical keyboard with RGB backlight and wireless connectivity.",14240.0,1600.0
+uuid-25,Peak Design Backpack,Accessories,"Ergonomic 20L everyday backpack designed for gear protection.",44792.0,2400.0
+uuid-26,Zhiyun Crane Plus,Accessories,"Handheld stabilizer for DSLRs and mirrorless systems.",59040.0,4800.0
+uuid-27,Atomos Ninja V,Accessories,"5-inch 4K HDMI recording monitor for external camera recording.",79840.0,7200.0
+uuid-28,Blackmagic Pocket 6K,Cameras,"Cinema camera with Super 35 sensor and EF lens mount.",319200.0,24000.0
+uuid-29,Nanlite Pavotube II,Lighting,"RGBWW LED pixel tube for creative studio lighting setups.",63840.0,5600.0
+uuid-30,Aputure LS C300d II,Lighting,"Powerful COB LED light for professional film production.",151840.0,13600.0
+uuid-31,WD 10TB Elements,Storage,"High-capacity external hard drive for long-term project archiving.",31998.4,2400.0
+uuid-32,Razer Blade 15,Computing,"High-performance laptop for gaming and intensive video rendering.",399998.4,28800.0
+uuid-33,ASUS ProArt Display,Computing,"Calibrated professional monitor for color-accurate design work.",111840.0,8800.0
+uuid-34,Zoom H6 Recorder,Audio,"Portable handy recorder with interchangeable capsule system.",52798.4,4800.0
+uuid-35,Tascam DR-40X,Audio,"Four-track digital audio recorder and USB audio interface.",31840.0,3200.0
+uuid-36,Lexar CFexpress 128GB,Storage,"Type B memory card for high-resolution cinema cameras.",23840.0,2400.0
+uuid-37,Godox SL-60W,Lighting,"Budget-friendly daylight-balanced LED video light for creators.",22240.0,2400.0
+uuid-38,SmallRig Camera Cage,Accessories,"Aluminum alloy protective frame for rigging camera accessories.",14240.0,1600.0
+uuid-39,Joby GorillaPod 5K,Accessories,"Flexible tripod for mounting cameras on various surfaces.",19040.0,1600.0
+uuid-40,Lowepro ProTactic 450,Accessories,"Heavy-duty tactical camera backpack with modular attachments.",39840.0,2400.0
+uuid-41,Anker PowerCore 26800,Accessories,"High-capacity portable charger for mobile devices and cameras.",10558.4,1280.0
+uuid-42,Kingston FURY 64GB RAM,Computing,"High-speed DDR5 memory kit for desktop workstation upgrades.",33600.0,2400.0
+uuid-43,Elgato Key Light,Lighting,"Desk-mounted LED panel for professional stream lighting.",31998.4,3200.0
+uuid-44,Philips Hue Play Bar,Lighting,"Smart ambient lighting for workspace and studio background.",25598.4,2400.0
+uuid-45,Dell UltraSharp U2723QE,Computing,"4K USB-C hub monitor with IPS Black technology.",92640.0,7200.0
+uuid-46,SteelSeries Arctis Nova,Audio,"Premium wireless headset with spatial audio for gaming.",55840.0,4000.0
+uuid-47,Corsair K95 Platinum,Computing,"Mechanical gaming keyboard with dedicated macro keys.",31840.0,2400.0
+uuid-48,LaCie Rugged SSD,Storage,"Drop-resistant external drive with USB-C connectivity.",36640.0,3200.0
+uuid-49,Pelican 1510 Case,Accessories,"Watertight hardshell travel case for sensitive equipment.",35040.0,3200.0
+uuid-50,Rodecaster Pro II,Audio,"Integrated audio production studio for podcasters and streamers.",111840.0,9600.0
+uuid-51,GoPro Suction Cup Mount,Accessories,"Industrial strength suction cup for action cameras.",6398.4,800.0
+uuid-52,Canon RF 85mm f/1.2L,Lenses,"Ultra-fast portrait lens for Canon mirrorless systems.",447840.0,19200.0
+uuid-53,LG UltraFine 5K Display,Computing,"High-resolution monitor optimized for macOS workflows.",207840.0,14400.0
+uuid-54,Samsung 990 Pro 2TB,Storage,"Internal NVMe SSD with extreme read/write speeds.",27198.4,1600.0
+uuid-55,Beyerdynamic DT 990 Pro,Audio,"Open-back studio headphones for professional mixing.",25440.0,2400.0
+uuid-56,Godox VL150 LED Light,Lighting,"Silent and powerful light source for video production.",63840.0,5600.0
+uuid-57,Panasonic Lumix GH6,Cameras,"Micro Four Thirds camera focused on high-end video features.",271840.0,13600.0
+uuid-58,Apple iPad Pro 12.9,Computing,"M2 chip tablet with Liquid Retina XDR display for artists.",175840.0,12800.0
+uuid-59,Razer DeathAdder V3 Pro,Computing,"Ultra-lightweight wireless gaming mouse.",23998.4,1600.0
+uuid-60,Logitech G915 TKL,Computing,"Low-profile wireless mechanical gaming keyboard.",36640.0,2400.0
+uuid-61,Nikon Z 24-70mm f/2.8 S,Lenses,"Professional-grade zoom lens for Nikon Z-series cameras.",367360.0,15200.0
+uuid-62,Peak Design Travel Tripod,Accessories,"Carbon fiber tripod that folds down extremely small.",95840.0,5600.0
+uuid-63,Goal Zero Yeti 500X,Accessories,"Portable power station for charging gear on remote shoots.",87840.0,8000.0
+uuid-64,PreSonus Eris E5,Audio,"Active studio monitors for accurate audio playback.",39840.0,4000.0
+uuid-65,Litra Torch 2.0,Lighting,"Compact, waterproof LED light for action photography.",14240.0,1600.0
+uuid-66,Insta360 X3,Cameras,"360-degree action camera with 5.7K video and AI editing.",71840.0,6400.0
+uuid-67,Blue Compass Boom Arm,Audio,"Premium broadcast boom arm with internal springs.",15840.0,1600.0
+uuid-68,Synology DS923+,Storage,"4-bay NAS for centralized file storage and backup.",95840.0,7200.0
+uuid-69,Huion Kamvas Pro 16,Computing,"2.5K pen display for professional digital drawing.",95840.0,7200.0
+uuid-70,PolarPro VND Filter,Accessories,"Variable neutral density filter for cinematic motion blur.",39840.0,2400.0
+uuid-71,Shimoda Explore V2 35,Accessories,"Adventure camera backpack for outdoor shooters.",63840.0,4000.0
+uuid-72,Intel Core i9-14900K,Computing,"Desktop processor with 24 cores for extreme multitasking.",94240.0,6400.0
+uuid-73,Nvidia RTX 4090,Computing,"Flagship graphics card for 4K gaming and 3D rendering.",255840.0,24000.0
+uuid-74,NZXT H7 Flow Case,Computing,"Mid-tower PC case with high airflow.",20640.0,2400.0
+uuid-75,Noctua NH-D15,Computing,"Premium dual-tower CPU cooler for silent performance.",17440.0,1600.0
+uuid-76,EVGA SuperNova 850 G6,Computing,"850W 80 Plus Gold modular power supply.",23840.0,2400.0
+uuid-77,Microsoft Surface Laptop 5,Computing,"Elegant touchscreen laptop for business use.",159840.0,12000.0
+uuid-78,Universal Audio Apollo Solo,Audio,"Thunderbolt 3 audio interface with real-time processing.",79840.0,7200.0
+uuid-79,Sigma 16mm f/1.4 DC DN,Lenses,"Wide-angle prime lens for APS-C mirrorless cameras.",63840.0,4000.0
+uuid-80,Tiffen Black Pro-Mist 1/4,Accessories,"Diffusion filter for creating a cinematic soft glow.",15200.0,1600.0
+uuid-81,Sony NP-FZ100 Battery,Accessories,"Rechargeable lithium-ion battery for Sony cameras.",12480.0,800.0
+uuid-82,ISDT LP2 Air Charger,Accessories,"Dual channel smart charger for camera batteries.",8800.0,800.0
+uuid-83,Tether Tools USB-C Cable,Accessories,"High-speed cable for tethered shooting.",8320.0,800.0
+uuid-84,GVM RGB LED Panel,Lighting,"Bi-color and RGB video light with app control.",20640.0,2400.0
+uuid-85,Savage Seamless Paper,Accessories,"Professional backdrop for studio portrait photography.",10400.0,1600.0
+uuid-86,Neewer C-Stand,Lighting,"Heavy-duty light stand with grip arm.",25440.0,3200.0
+uuid-87,Comica BoomX-D D2,Audio,"Wireless lapel microphone system for dual interviews.",30240.0,3200.0
+uuid-88,ViewSonic ColorPro 27,Computing,"Factory-calibrated monitor for photographers.",79840.0,6400.0
+uuid-89,Crucial X8 2TB SSD,Storage,"Portable SSD with rugged design and USB 3.2 speed.",22240.0,1600.0
+uuid-90,G.Skill Trident Z5 RGB,Computing,"32GB DDR5 RAM kit with high frequency.",20000.0,1600.0
+uuid-91,ASUS ROG Strix Z790-E,Computing,"High-end motherboard with Wi-Fi 6E.",79840.0,5600.0
+uuid-92,Audioengine A2+ Wireless,Audio,"Desktop speakers with built-in DAC and Bluetooth.",43040.0,3200.0
+uuid-93,Logitech Brio 4K Webcam,Computing,"Ultra HD webcam for streaming and conferencing.",31840.0,2400.0
+uuid-94,Xbox Wireless Controller,Computing,"Ergonomic controller for PC and console gaming.",9440.0,800.0
+uuid-95,DJI Mini 3 Pro,Drones,"Sub-249g drone with 4K HDR video.",121440.0,8000.0
+uuid-96,DJI OM 6 Gimbal,Accessories,"Handheld stabilizer for smooth mobile video recording.",25440.0,2400.0
+uuid-97,Falcon Eyes RX-18TD,Lighting,"Flexible LED light mat for creative lighting.",72000.0,6400.0
+uuid-98,Eizo ColorEdge CG2700S,Computing,"Top-tier monitor with built-in calibration sensor.",399840.0,28800.0
+uuid-99,Elgato 4K60 Pro MK.2,Computing,"Internal capture card for high-resolution recording.",39840.0,4000.0
+uuid-100,Loupedeck Live S,Accessories,"Custom console for streamers and content creators.",30240.0,3200.0
+uuid-101,Microfiber Lens Cloth (5-Pack),Accessories,High-quality lint-free cloths for cleaning optics.,800.0,80.0
+uuid-102,AA Rechargeable Batteries (4-Pack),Accessories,High-capacity 2500mAh batteries for flashes.,3200.0,320.0
+uuid-103,Lens Cleaning Pen,Accessories,Dual-tipped tool with brush and carbon cleaning tip.,1280.0,150.0
+uuid-104,Universal Hot Shoe Level,Accessories,Small bubble level that slides into camera hot shoe.,640.0,50.0
+uuid-105,SD Card Protective Case,Storage,Water-resistant hardshell case for 8 SD cards.,1120.0,100.0
+uuid-106,White Balance Card Set,Accessories,Set of 3 cards (Grey/White/Black) for color correction.,960.0,80.0
+uuid-107,Smartphone Tripod Mount,Accessories,Adjustable clamp with 1/4-inch screw thread.,800.0,80.0
+uuid-108,Camera Rain Cover,Accessories,Waterproof nylon cover for DSLR with zoom lens.,2400.0,400.0
+uuid-109,Memory Card Reader USB 3.0,Storage,High-speed dual slot reader for SD and MicroSD.,2880.0,300.0
+uuid-110,Step-Up Filter Ring Set,Lenses,Set of 8 rings to fit larger filters on small lenses.,2560.0,200.0
+uuid-111,Tabletop Mini Tripod,Accessories,Compact tripod for vlogging or webcams.,1600.0,200.0
+uuid-112,Wired Remote Shutter,Accessories,Basic shutter release cable to prevent camera shake.,1440.0,150.0
+uuid-113,Collapsible 5-in-1 Reflector,Lighting,24-inch multi-disc for lighting control.,3200.0,350.0
+uuid-114,Silicon Camera Skin,Accessories,Protective rubber case for DSLR body.,3520.0,300.0
+uuid-115,Neoprene Lens Pouch,Accessories,Padded drawstring bag for lens protection.,1280.0,100.0
+uuid-116,Hand Grip Strap,Accessories,Secure padded wrist strap for heavy cameras.,1920.0,200.0
+uuid-117,HDMI to Mini-HDMI Cable,Accessories,6ft cable for connecting cameras to monitors.,1600.0,150.0
+uuid-118,Lens Hood (58mm Universal),Lenses,Petal-shaped hood to prevent lens flare.,1120.0,100.0
+uuid-119,Camera Body Cap & Rear Lens Cap,Accessories,Replacement caps for Sony E-mount.,640.0,50.0
+uuid-120,Air Blower Dust Cleaner,Accessories,Powerful rubber bulb for sensor and lens cleaning.,960.0,80.0
+uuid-121,USB-C Hub (4-Port),Computing,Compact USB 3.0 expansion for laptops.,2400.0,250.0
+uuid-122,Bluetooth Shutter Remote,Accessories,Wireless remote for iPhone and Android cameras.,800.0,80.0
+uuid-123,Velcro Cable Ties (50-Pack),Accessories,Reusable straps for organizing studio cables.,1280.0,100.0
+uuid-124,UV Filter (67mm),Lenses,Basic protective filter for front lens element.,1920.0,200.0
+uuid-125,Circular Polarizer (52mm),Lenses,Filter to reduce reflections and blue skies.,2880.0,300.0
+uuid-126,LED Video Pocket Light,Lighting,Dimmable mini light for macro and vlogging.,4800.0,500.0
+uuid-127,Cold Shoe Extension Bar,Accessories,Dual mount bar for lights and microphones.,1600.0,150.0
+uuid-128,Camera Shoulder Strap (Vintage),Accessories,Woven bohemian style durable strap.,2080.0,200.0
+uuid-129,Analog Film (35mm Roll),Accessories,Single roll of Kodak Gold 200 (36 exp).,3840.0,0.0
+uuid-130,Laptop Stand (Aluminum),Computing,Portable ventilated stand for video editing.,4480.0,400.0
+uuid-131,Boutique Camera Screw Set,Accessories,Spare 1/4 and 3/8 screws for tripods/cages.,960.0,50.0
+uuid-132,Small Padded Gear Bag,Accessories,Compact insert for keeping gear in normal backpacks.,2240.0,200.0
+uuid-133,Grey Card Lanyard,Accessories,Focus and exposure aid for portraits.,1120.0,100.0
+uuid-134,Wireless Mouse (Optical),Computing,Silent click mouse for editing on the go.,2560.0,250.0
+uuid-135,Micro-USB to USB-C Adapter,Computing,Set of 2 adapters for legacy cables.,640.0,50.0
+uuid-136,Gaffer Tape (Small Roll),Accessories,Non-residue tape for studio marking.,1600.0,150.0
+uuid-137,AA Battery Storage Box,Accessories,Clear plastic case for 4 AA batteries.,480.0,30.0
+uuid-138,Tabletop Background Paper,Lighting,Small 2x3ft marble pattern for product shots.,1920.0,200.0
+uuid-139,Clip-on Ring Light,Lighting,Mini light for smartphones and zoom calls.,1280.0,150.0
+uuid-140,Lens Cap Leash (3-Pack),Accessories,Small adhesive string to prevent losing caps.,640.0,50.0
+uuid-141,MicroSD to SD Adapter,Storage,High-speed adapter for camera use.,480.0,40.0
+uuid-142,Paracord Camera Wrist Loop,Accessories,Handmade heavy-duty safety tether.,1440.0,100.0
+uuid-143,Screen Protector (Tempered),Accessories,Hardened glass for camera LCD screen.,1280.0,100.0
+uuid-144,3.5mm Extension Cable (3ft),Audio,Braided cable for lavalier microphones.,960.0,100.0
+uuid-145,Plastic Rain Poncho (5-Pack),Accessories,Emergency use for outdoor crew.,800.0,0.0
+uuid-146,Anti-Static Brush,Accessories,For cleaning electronic components and dust.,1120.0,100.0
+uuid-147,Silicon Lens Cap (Universal),Lenses,Stretchy cover that fits any lens size.,1600.0,150.0
+uuid-148,Hot Shoe Phone Mount,Accessories,Mounts a smartphone on top of a DSLR.,1440.0,150.0
+uuid-149,Bubble Level Cube,Accessories,Triple axis level for hot shoe mounting.,960.0,100.0
+uuid-150,Notebook for Creators,Accessories,Pocket journal for storyboarding and notes.,800.0,50.0

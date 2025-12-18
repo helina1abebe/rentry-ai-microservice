@@ -1,18 +1,17 @@
 from fastapi import FastAPI, HTTPException
 from database import get_db_products
 from services.recommendation import calculate_similar_items
+# --- ADD THIS IMPORT ---
+from services.pricing import predict_rental_price
 
 app = FastAPI()
 
 @app.get("/recommend/{product_uuid}")
 async def recommend_products(product_uuid: str):
-    # Step 1: Get data from the actual database
     data = get_db_products()
-    
     if not data:
         raise HTTPException(status_code=500, detail="Could not retrieve product data")
 
-    # Step 2: Run the Recommendation Logic
     recommendations = calculate_similar_items(product_uuid, data)
     
     if not recommendations:
@@ -23,6 +22,20 @@ async def recommend_products(product_uuid: str):
         "original_product_id": product_uuid,
         "recommended_ids": recommendations
     }
+
+# --- ADD THIS NEW ROUTE ---
+@app.get("/predict-price/{market_value}")
+async def get_suggested_price(market_value: float):
+    try:
+        suggestion = predict_rental_price(market_value)
+        return {
+            "status": "success",
+            "market_value_input": market_value,
+            "suggested_daily_rent": suggestion,
+            "algorithm": "Linear Regression"
+        }
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
 
 if __name__ == "__main__":
     import uvicorn
