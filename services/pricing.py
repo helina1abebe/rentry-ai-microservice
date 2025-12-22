@@ -44,3 +44,6 @@ def predict_rental_price(market_value):
         else:
             # Tier 5: High-value assets/Luxury cars (0.1% - e.g., 4M -> 4,000)
             return round(market_value * 0.001, 2)
+        # You can log the exception if needed
+        # print(f"Error in prediction model: {e}")
+        # raise e
