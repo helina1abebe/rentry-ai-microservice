@@ -21,7 +21,9 @@ def validate_image_quality(image_path):
         brightness_score = np.mean(gray)
 
         # Logic Gates
-        is_blurry = blur_score < 100
+        # is_blurry = blur_score < 100
+        # Changed this from 100 to 300 to be more strict
+        is_blurry = blur_score < 300
         is_too_dark = brightness_score < 40
 
         if is_blurry:
