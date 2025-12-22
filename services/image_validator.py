@@ -26,6 +26,12 @@ def validate_image_quality(image_path):
         is_blurry = blur_score < 300
         is_too_dark = brightness_score < 40
 
+  # what if the image is too light?
+  # fix the logic here because if one of the conditions is met it returns without checking the others
+        is_too_light = brightness_score > 200
+        if is_too_light:
+            return {"valid": False, "reason": "Image is too light", "score": round(brightness_score, 2)}
+
         if is_blurry:
             return {"valid": False, "reason": "Image is too blurry", "score": round(blur_score, 2)}
         if is_too_dark:
