@@ -1,41 +1,30 @@
 from fastapi import FastAPI, HTTPException
 from database import get_db_products
 from services.recommendation import calculate_similar_items
-# --- ADD THIS IMPORT ---
 from services.pricing import predict_rental_price
+from services.image_validator import validate_image_quality # Import your worker
 
 app = FastAPI()
 
+# --- 1. Recommendation Route ---
 @app.get("/recommend/{product_uuid}")
-async def recommend_products(product_uuid: str):
+async def recommend(product_uuid: str):
     data = get_db_products()
-    if not data:
-        raise HTTPException(status_code=500, detail="Could not retrieve product data")
+    recs = calculate_similar_items(product_uuid, data)
+    return {"status": "success", "recommended_ids": recs}
 
-    recommendations = calculate_similar_items(product_uuid, data)
-    
-    if not recommendations:
-        return {"status": "success", "message": "No similar products found", "data": []}
-
-    return {
-        "status": "success",
-        "original_product_id": product_uuid,
-        "recommended_ids": recommendations
-    }
-
-# --- ADD THIS NEW ROUTE ---
+# --- 2. Pricing Route ---
 @app.get("/predict-price/{market_value}")
-async def get_suggested_price(market_value: float):
-    try:
-        suggestion = predict_rental_price(market_value)
-        return {
-            "status": "success",
-            "market_value_input": market_value,
-            "suggested_daily_rent": suggestion,
-            "algorithm": "Linear Regression"
-        }
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+async def price(market_value: float):
+    suggestion = predict_rental_price(market_value)
+    return {"status": "success", "suggested_rent": suggestion}
+
+# --- 3. NEW: Image Validation Route ---
+@app.get("/validate-image/")
+async def check_image(path: str):
+    # This calls the code you wrote in services/image_validator.py
+    result = validate_image_quality(path)
+    return result
 
 if __name__ == "__main__":
     import uvicorn
