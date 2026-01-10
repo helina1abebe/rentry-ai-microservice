@@ -14,7 +14,21 @@ def get_db_products():
         if not url:
             raise ConnectionError("No URL")
         conn = psycopg2.connect(url)
-        # ... (rest of your live DB code)
+        print("✅ Connected to PostgreSQL successfully")
+        cursor = conn.cursor()
+
+        cursor.execute("""
+            SELECT id, name, description
+            FROM products
+        """)
+
+        products = cursor.fetchall()
+        print("📦 Products from DB:", products)
+
+
+        cursor.close()
+        conn.close()
+        return products
         
     except Exception:
         print("⚠️ Database offline. Reading from pricing_data.csv instead.")
